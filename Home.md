@@ -1,5 +1,11 @@
 Welcome to the jptantan wiki!
 
+## 需求說明
+網站功能直接 **複製** 或 _參考_ 如下網站
+- [esjzone](https://www.esjzone.cc)
+
+
+---
 ## 參考連結
 
 ### 環境類
