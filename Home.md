@@ -1,8 +1,10 @@
 Welcome to the jptantan wiki!
 
 ## 需求說明
-功能直接 **複製** 或 _參考_ 如下網站
+功能直接 **複製** 或 _參考_ 下列網站
 - [esjzone](https://www.esjzone.cc)
+- [bokete](https://bokete.jp/)
+- [成為小說家吧](http://syosetu.com/)
 
 
 ---
