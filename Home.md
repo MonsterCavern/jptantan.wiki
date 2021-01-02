@@ -12,7 +12,7 @@ Welcome to the jptantan wiki!
 > 遇到問題找到的解法都可以編輯這邊給其他人或未來的自己參考
 
 ###
-- [Laravel Dojo](https://docs.laravel-dojo.com/laravel/5.5/blade)
+- [Laravel Dojo](https://docs.laravel-dojo.com/laravel/5.5)
 
 ### 環境類
 - [Homestead 安裝問題彙總](https://learnku.com/laravel/t/4796/ssh-auth-method-private-key-solution-summary-when-homestead-starts)
