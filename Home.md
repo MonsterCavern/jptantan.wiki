@@ -11,6 +11,9 @@ Welcome to the jptantan wiki!
 ## 參考連結
 > 遇到問題找到的解法都可以編輯這邊給其他人或未來的自己參考
 
+###
+- [Laravel Dojo](https://docs.laravel-dojo.com/laravel/5.5/blade)
+
 ### 環境類
 - [Homestead 安裝問題彙總](https://learnku.com/laravel/t/4796/ssh-auth-method-private-key-solution-summary-when-homestead-starts)
 - [第 14 天：以 XAMPP 建置 PHP/Laravel 開發環境](https://medium.com/@shengyou/2018ironman-eos-for-php-developer-day14-4c5424fc7232)
